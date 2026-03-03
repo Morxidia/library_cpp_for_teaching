@@ -7,8 +7,6 @@
             "args": [
                 "-fdiagnostics-color=always",
                 "-g",
-                "All_the_sort.cpp",
-                "my_lib.cpp",
                 "${file}",
                 "-o",
                 "${fileDirname}/${fileBasenameNoExtension}"
